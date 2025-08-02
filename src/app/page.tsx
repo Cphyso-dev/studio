@@ -10,8 +10,8 @@ export default function Home() {
       <section className="w-full h-[80vh] relative flex items-center justify-center text-center text-white overflow-hidden">
         <Image
           src="https://placehold.co/1920x1080.png"
-          alt="Soccer stadium at night"
-          data-ai-hint="soccer stadium"
+          alt="Soccer team celebrating a victory"
+          data-ai-hint="soccer team"
           fill={true}
           objectFit="cover"
           className="absolute z-0"
